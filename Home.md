@@ -17,7 +17,7 @@ EV3標準ソフトウェアには、PCとインテリジェントブロックと
 # 作成したソフトがこちら!!
 ![スクリーンショット (73).png](https://qiita-image-store.s3.amazonaws.com/0/183170/7e7b3437-b06d-ce64-c14c-c6ad5036153b.png)
 
-<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">本日Qiitaにて公開するKoushiro製作ソフト、「Connect to EV3」のご紹介。<br>EV3rtユーザー向けBluetoothロガーソフトです。<br>詳しくはQiitaのエントリーをご覧ください。<a href="https://t.co/jCeLM1AdJY">https://t.co/jCeLM1AdJY</a><a href="https://twitter.com/hashtag/qiita?src=hash&amp;ref_src=twsrc%5Etfw">#qiita</a> <a href="https://twitter.com/hashtag/EV3rt?src=hash&amp;ref_src=twsrc%5Etfw">#EV3rt</a> <a href="https://t.co/rWOKChsS6Y">pic.twitter.com/rWOKChsS6Y</a></p>&mdash; Koushiro0322 (@Koushiro_A) <a href="https://twitter.com/Koushiro_A/status/1071443582052007937?ref_src=twsrc%5Etfw">2018年12月8日</a></blockquote><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script> 
+<blockquote class="twitter-tweet" data-lang="ja"><p lang="ja" dir="ltr">本日Qiitaにて公開するKoushiro製作ソフト、「Connect to EV3」のご紹介。<br>EV3rtユーザー向けBluetoothロガーソフトです。<br>詳しくはQiitaのエントリーをご覧ください。<a href="https://t.co/jCeLM1AdJY">https://t.co/jCeLM1AdJY</a><a href="https://twitter.com/hashtag/qiita?src=hash&amp;ref_src=twsrc%5Etfw">#qiita</a> <a href="https://twitter.com/hashtag/EV3rt?src=hash&amp;ref_src=twsrc%5Etfw">#EV3rt</a> <a href="https://t.co/rWOKChsS6Y">pic.twitter.com/rWOKChsS6Y</a></p>&mdash; Koushiro0322 (@Koushiro_A) <a href="https://twitter.com/Koushiro_A/status/1071443582052007937?ref_src=twsrc%5Etfw">2018年12月8日</a></blockquote>
 
 
 名前は**"Connect to EV3"**です。
